@@ -68,55 +68,55 @@ sudo bash setup.sh
 Display help:
 
 ```bash
-bug --help
+./bug hunter tool kit.sh --help
 ```
 
 Reconnaissance and detection without active fuzzing:
 
 ```bash
-bug -d example.com --no-exploit
+./bug hunter tool kit.sh-d example.com --no-exploit
 ```
 
 Quick scan:
 
 ```bash
-bug -d example.com --quick
+./bug hunter tool kit.sh -d example.com --quick
 ```
 
 Subdomain enumeration:
 
 ```bash
-bug -d example.com -sub
+./bug hunter tool kit.sh -d example.com -sub
 ```
 
 URL collection:
 
 ```bash
-bug -d example.com -url
+./bug hunter tool kit.sh -d example.com -url
 ```
 
 JavaScript analysis:
 
 ```bash
-bug -d example.com -js
+./bug hunter tool kit.sh -d example.com -js
 ```
 
 Port scanning:
 
 ```bash
-bug -d example.com -ports
+./bug hunter tool kit.sh -d example.com -ports
 ```
 
 Admin panel discovery:
 
 ```bash
-bug -d example.com --admin
+./bug hunter tool kit.sh-d example.com --admin
 ```
 
 Report generation:
 
 ```bash
-bug -d example.com -report
+./bug hunter tool kit.sh -d example.com -report
 ```
 
 ## Configuration
